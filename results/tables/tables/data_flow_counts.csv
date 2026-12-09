@@ -1,0 +1,9 @@
+Check,Count
+Raw collisions,513801
+Selected motorway collisions,7206
+Selected casualties before target exclusions,11181
+Invalid target rows excluded,0
+Final casualty rows,11181
+Unmatched casualty-to-vehicle links,0
+Missing/unparseable dates,0
+Missing/unparseable times,0

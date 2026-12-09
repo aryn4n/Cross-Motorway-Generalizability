@@ -1,0 +1,38 @@
+feature,display_name,source,raw_field,feature_set,treatment,availability
+age_of_casualty,Age of casualty,casualty,age_of_casualty,Core,numeric,retrospective core context
+sex_of_casualty,Sex of casualty,casualty,sex_of_casualty,Core,categorical,retrospective core context
+casualty_class,Casualty class,casualty,casualty_class,Core,categorical,retrospective core context
+casualty_type,Casualty type,casualty,casualty_type,Core,categorical,retrospective core context
+car_passenger,Car passenger,casualty,car_passenger,Core,categorical,retrospective core context
+bus_or_coach_passenger,Bus or coach passenger,casualty,bus_or_coach_passenger,Core,categorical,retrospective core context
+pedestrian_location,Pedestrian location,casualty,pedestrian_location,Core,categorical,retrospective core context
+pedestrian_movement,Pedestrian movement,casualty,pedestrian_movement,Core,categorical,retrospective core context
+speed_limit,Speed limit,collision,speed_limit,Core,numeric,retrospective core context
+road_type,Road type,collision,road_type,Core,categorical,retrospective core context
+junction_detail,Junction detail,collision,junction_detail,Core,categorical,retrospective core context
+junction_control,Junction control,collision,junction_control,Core,categorical,retrospective core context
+pedestrian_crossing,Pedestrian crossing,collision,pedestrian_crossing,Core,categorical,retrospective core context
+light_conditions,Light conditions,collision,light_conditions,Core,categorical,retrospective core context
+weather_conditions,Weather conditions,collision,weather_conditions,Core,categorical,retrospective core context
+road_surface_conditions,Road surface conditions,collision,road_surface_conditions,Core,categorical,retrospective core context
+urban_or_rural_area,Urban or rural area,collision,urban_or_rural_area,Core,categorical,retrospective core context
+number_of_vehicles,Number of vehicles,collision,number_of_vehicles,Core,numeric,retrospective core context
+hour,Hour,collision,hour,Core,categorical,retrospective core context
+day_of_week_derived,Weekday,collision,day_of_week_derived,Core,categorical,retrospective core context
+month,Month,collision,month,Core,categorical,retrospective core context
+veh__vehicle_type,Vehicle: vehicle type,vehicle,vehicle_type,Core,categorical,retrospective core context
+veh__age_of_vehicle,Vehicle: age of vehicle,vehicle,age_of_vehicle,Core,numeric,retrospective core context
+veh__engine_capacity_cc,Vehicle: engine capacity cc,vehicle,engine_capacity_cc,Core,numeric,retrospective core context
+veh__propulsion_code,Vehicle: propulsion code,vehicle,propulsion_code,Core,categorical,retrospective core context
+veh__towing_and_articulation,Vehicle: towing and articulation,vehicle,towing_and_articulation,Core,categorical,retrospective core context
+veh__age_of_driver,Vehicle: age of driver,vehicle,age_of_driver,Core,numeric,retrospective core context
+veh__sex_of_driver,Vehicle: sex of driver,vehicle,sex_of_driver,Core,categorical,retrospective core context
+veh__journey_purpose_of_driver,Vehicle: journey purpose of driver,vehicle,journey_purpose_of_driver,Core,categorical,retrospective core context
+veh__vehicle_manoeuvre,Vehicle: vehicle manoeuvre,vehicle,vehicle_manoeuvre,Extended addition,categorical,retrospective collision circumstances
+veh__junction_location,Vehicle: junction location,vehicle,junction_location,Extended addition,categorical,retrospective collision circumstances
+veh__vehicle_location_restricted_lane,Vehicle: vehicle location restricted lane,vehicle,vehicle_location_restricted_lane,Extended addition,categorical,retrospective collision circumstances
+veh__skidding_and_overturning,Vehicle: skidding and overturning,vehicle,skidding_and_overturning,Extended addition,categorical,retrospective collision circumstances
+veh__vehicle_leaving_carriageway,Vehicle: vehicle leaving carriageway,vehicle,vehicle_leaving_carriageway,Extended addition,categorical,retrospective collision circumstances
+veh__first_point_of_impact,Vehicle: first point of impact,vehicle,first_point_of_impact,Extended addition,categorical,retrospective collision circumstances
+veh__hit_object_in_carriageway,Vehicle: hit object in carriageway,vehicle,hit_object_in_carriageway,Extended addition,categorical,retrospective collision circumstances
+veh__hit_object_off_carriageway,Vehicle: hit object off carriageway,vehicle,hit_object_off_carriageway,Extended addition,categorical,retrospective collision circumstances

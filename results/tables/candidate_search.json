@@ -1,0 +1,78 @@
+{
+  "Dummy": [
+    {
+      "balance": false
+    }
+  ],
+  "Logistic Regression": [
+    {
+      "C": 0.1,
+      "balance": false
+    },
+    {
+      "C": 1.0,
+      "balance": true
+    },
+    {
+      "C": 10.0,
+      "balance": true
+    }
+  ],
+  "Random Forest": [
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 5,
+      "balance": false
+    },
+    {
+      "max_depth": null,
+      "min_samples_leaf": 5,
+      "balance": true
+    },
+    {
+      "max_depth": 12,
+      "min_samples_leaf": 10,
+      "balance": true
+    }
+  ],
+  "XGBoost": [
+    {
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 250,
+      "balance": false
+    },
+    {
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "n_estimators": 250,
+      "balance": true
+    },
+    {
+      "max_depth": 5,
+      "learning_rate": 0.05,
+      "n_estimators": 250,
+      "balance": true
+    }
+  ],
+  "CatBoost": [
+    {
+      "depth": 4,
+      "iterations": 300,
+      "learning_rate": 0.05,
+      "balance": false
+    },
+    {
+      "depth": 4,
+      "iterations": 300,
+      "learning_rate": 0.05,
+      "balance": true
+    },
+    {
+      "depth": 6,
+      "iterations": 300,
+      "learning_rate": 0.05,
+      "balance": true
+    }
+  ]
+}
