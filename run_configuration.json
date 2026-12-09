@@ -1,0 +1,59 @@
+{
+  "seed": 20261028,
+  "roads": [
+    "M1",
+    "M4",
+    "M6",
+    "M25"
+  ],
+  "models": [
+    "Dummy",
+    "Logistic Regression",
+    "Random Forest",
+    "XGBoost",
+    "CatBoost"
+  ],
+  "inner_folds": 3,
+  "bootstrap_replicates": 300,
+  "shap_sample_per_road": 400,
+  "run_matched": true,
+  "run_temporal": true,
+  "run_three_class": false,
+  "primary_metric": "average precision",
+  "threshold_rule": "maximum inner out-of-fold macro-F1; tie nearest 0.5",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "catboost": "1.2.10",
+    "shap": "0.54.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "openpyxl": "3.1.5"
+  },
+  "input_manifest": [
+    {
+      "file": "dft-road-casualty-statistics-collision-last-5-years.csv",
+      "bytes": 97669586,
+      "sha256": "06a03c0e5504175e23ed98e3e0b4767ac61d396c073405a1bddab9339c18f948"
+    },
+    {
+      "file": "dft-road-casualty-statistics-casualty-last-5-years.csv",
+      "bytes": 53685509,
+      "sha256": "870be5a934ae10baf5c52163d59eccba0ab2f40327ffa6b2bd354d2e7ee6b108"
+    },
+    {
+      "file": "dft-road-casualty-statistics-vehicle-last-5-years.csv",
+      "bytes": 103741631,
+      "sha256": "05453dca2651ad8a27b4ac0e6a0450a852c506e4d495111ffca398f3d311e26a"
+    },
+    {
+      "file": "dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx",
+      "bytes": 85112,
+      "sha256": "51b08606ef3dad1ae5d4c8726241b022fc8e4bbdc910ef0e5cc2fb92b054fc12"
+    }
+  ]
+}

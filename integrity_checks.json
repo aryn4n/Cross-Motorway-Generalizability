@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "casualties": 11181,
+  "distinct_collisions": 7206,
+  "outer_result_rows": 40,
+  "core_features": 29,
+  "extended_features": 37,
+  "all_models_reported": true,
+  "one_outer_prediction_per_casualty_per_model_per_set": true,
+  "input_hashes_unchanged": true,
+  "three_class_executed": false,
+  "temporal_executed": true
+}
