@@ -1,0 +1,83 @@
+13:40:00 Running code cell 3: from pathlib import Path
+13:40:29 Completed code cell 3; outputs=3
+13:40:29 Running code cell 5: raw_collision = pd.read_csv(FILES['collision'], dtype={'collision_index':'string'}, low_me
+13:40:37 Completed code cell 5; outputs=4
+13:40:37 Running code cell 7: CASUALTY_FEATURES = ['age_of_casualty','sex_of_casualty','casualty_class','casualty_type',
+13:40:37 Completed code cell 7; outputs=1
+13:40:37 Running code cell 9: def code_string(value):
+13:40:39 Completed code cell 9; outputs=1
+13:40:45 {"cells": 40, "code_cells": 19, "executed_code_cells": 4, "embedded_images": 0, "errors": [{"cell": 9, "name": "AssertionError", "message": "Unmapped codes require investigation, not silent recoding: [{'feature': 'veh__skidding_and_overturning', 'n': 8449, 'codes': 'UNMAPPED_CODE_0'}, {'feature': 'veh__hit_object_in_carriageway', 'n': 10211, 'codes': 'UNMAPPED_CODE_0'}, {'feature': 'veh__hit_object_off_carriageway', 'n': 9394, 'codes': 'UNMAPPED_CODE_0'}]"}]}
+13:42:06 Running code cell 3: from pathlib import Path
+13:42:11 Completed code cell 3; outputs=3
+13:42:11 Running code cell 5: raw_collision = pd.read_csv(FILES['collision'], dtype={'collision_index':'string'}, low_me
+13:42:21 Completed code cell 5; outputs=4
+13:42:21 Running code cell 7: CASUALTY_FEATURES = ['age_of_casualty','sex_of_casualty','casualty_class','casualty_type',
+13:42:21 Completed code cell 7; outputs=1
+13:42:21 Running code cell 9: def code_string(value):
+13:42:24 Completed code cell 9; outputs=2
+13:42:24 Running code cell 11: fig,axes=plt.subplots(1,2,figsize=(12,5),gridspec_kw={'width_ratios':[1,1.2]})
+13:42:30 Completed code cell 11; outputs=4
+13:42:30 Running code cell 13: fig,axes=plt.subplots(1,2,figsize=(13,4.5))
+13:42:32 Completed code cell 13; outputs=1
+13:42:32 Running code cell 15: distribution_features=['speed_limit','light_conditions','veh__vehicle_type','age_of_casual
+13:42:38 Completed code cell 15; outputs=2
+13:42:43 {"cells": 40, "code_cells": 19, "executed_code_cells": 7, "embedded_images": 4, "errors": [{"cell": 15, "name": "TypeError", "message": "'<' not supported between instances of 'float' and 'str'"}]}
+13:43:44 Running code cell 3: from pathlib import Path
+13:43:48 Completed code cell 3; outputs=3
+13:43:48 Running code cell 5: raw_collision = pd.read_csv(FILES['collision'], dtype={'collision_index':'string'}, low_me
+13:43:54 Completed code cell 5; outputs=4
+13:43:54 Running code cell 7: CASUALTY_FEATURES = ['age_of_casualty','sex_of_casualty','casualty_class','casualty_type',
+13:43:54 Completed code cell 7; outputs=1
+13:43:54 Running code cell 9: def code_string(value):
+13:43:55 Completed code cell 9; outputs=2
+13:43:55 Running code cell 11: fig,axes=plt.subplots(1,2,figsize=(12,5),gridspec_kw={'width_ratios':[1,1.2]})
+13:43:58 Completed code cell 11; outputs=4
+13:43:58 Running code cell 13: fig,axes=plt.subplots(1,2,figsize=(13,4.5))
+13:43:58 Completed code cell 13; outputs=1
+13:43:58 Running code cell 15: distribution_features=['speed_limit','light_conditions','veh__vehicle_type','age_of_casual
+13:44:03 Completed code cell 15; outputs=4
+13:44:03 Running code cell 17: CANDIDATES = {
+13:44:03 Completed code cell 17; outputs=1
+13:44:03 Running code cell 19: def score_predictions(y,prob,threshold=.5,weights=None):
+13:44:03 Completed code cell 19; outputs=0
+13:44:03 Running code cell 21: fits={};prediction_parts=[];result_rows=[];split_rows=[]
+14:04:10 Running code cell 3: from pathlib import Path
+14:04:15 Completed code cell 3; outputs=3
+14:04:15 Running code cell 5: raw_collision = pd.read_csv(FILES['collision'], dtype={'collision_index':'string'}, low_me
+14:04:20 Completed code cell 5; outputs=4
+14:04:20 Running code cell 7: CASUALTY_FEATURES = ['age_of_casualty','sex_of_casualty','casualty_class','casualty_type',
+14:04:20 Completed code cell 7; outputs=1
+14:04:20 Running code cell 9: def code_string(value):
+14:04:21 Completed code cell 9; outputs=2
+14:04:21 Running code cell 11: fig,axes=plt.subplots(1,2,figsize=(12,5),gridspec_kw={'width_ratios':[1,1.2]})
+14:04:24 Completed code cell 11; outputs=4
+14:04:24 Running code cell 13: fig,axes=plt.subplots(1,2,figsize=(13,4.5))
+14:04:24 Completed code cell 13; outputs=1
+14:04:24 Running code cell 15: distribution_features=['speed_limit','light_conditions','veh__vehicle_type','age_of_casual
+14:04:28 Completed code cell 15; outputs=4
+14:04:28 Running code cell 17: CANDIDATES = {
+14:04:29 Completed code cell 17; outputs=1
+14:04:29 Running code cell 19: def score_predictions(y,prob,threshold=.5,weights=None):
+14:04:29 Completed code cell 19; outputs=0
+14:04:29 Running code cell 21: fits={};prediction_parts=[];result_rows=[];split_rows=[]
+14:22:13 Completed code cell 21; outputs=42
+14:22:13 Running code cell 23: fig,axes=plt.subplots(2,2,figsize=(12,8),sharey=True)
+14:22:15 Completed code cell 23; outputs=3
+14:22:15 Running code cell 25: for kind in ['PR','ROC']:
+14:22:19 Completed code cell 25; outputs=2
+14:22:19 Running code cell 27: for normalize,label in [(None,'Counts'),('true','Proportion within true class')]:
+14:22:23 Completed code cell 27; outputs=3
+14:22:23 Running code cell 29: gss=GroupShuffleSplit(n_splits=1,test_size=.2,random_state=SEED)
+14:24:30 Completed code cell 29; outputs=1
+14:24:30 Running code cell 31: def paired_cluster_delta(y,p_a,p_b,groups,repeats=BOOTSTRAPS):
+14:25:27 Completed code cell 31; outputs=2
+14:25:27 Running code cell 33: shap_samples={};shap_arrays={};shap_bases={};importance_rows=[]
+14:25:34 Completed code cell 33; outputs=5
+14:25:34 Running code cell 35: temporal_rows=[]
+14:27:42 Completed code cell 35; outputs=2
+14:52:00 Running code cell 37: three_class_rows=[]
+14:52:00 Completed code cell 37; outputs=1
+14:52:00 Running code cell 39: assert len(results)==len(FEATURE_SETS)*len(ROADS)*len(MODELS)
+14:52:00 Completed code cell 39; outputs=2
+14:52:01 Notebook completed without execution errors.
+14:52:03 {"cells": 40, "code_cells": 19, "executed_code_cells": 19, "embedded_images": 19, "errors": []}
